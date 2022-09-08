@@ -8,3 +8,9 @@
 - [ファイルを削除する](https://github.com/tablacus/LSX-Dodgers/wiki/delete)
 - [ファイルをコピーする](https://github.com/tablacus/LSX-Dodgers/wiki/copy1)
 - [ファイル一覧を表示する](https://github.com/tablacus/LSX-Dodgers/wiki/ls)
+
+***
+
+上記のサンプルプログラムのソースと実行ファイルのディスクイメージ
+
+https://tablacus.github.io/LSX-Dodgers/sample.zip
