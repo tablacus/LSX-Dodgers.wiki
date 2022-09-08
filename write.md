@@ -51,3 +51,4 @@ MESSAGE:
 	DB	"hello, world", 0DH, 0AH
 MESEND:
 ```
+このプログラムを実行するとカレントに`HELLO.TXT`というファイルが作成され、内容は「hello, world」になる
