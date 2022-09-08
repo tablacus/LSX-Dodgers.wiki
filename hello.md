@@ -1,9 +1,11 @@
-画面に「hello, world」を表示させるプログラム
+# 画面に「hello, world」を表示させるプログラム
 
 LSX-Dodgers・MSX-DOS・CP/Mで動作します。
 
 LSX-Dodgers等のプログラム(COMファイル)は0100H番地に読み込まれ0100H番地がコールされます。
+
 [システムコール](https://github.com/tablacus/LSX-Dodgers/blob/master/LDCALL.TXT)はCレジスタにシステムコール番号を入れて0005H番地をコールします。
+
 終了は`JP 0`でも Cに0を入れてシステムコールを呼んでも、`RET`で戻っても良いです。
 
 ```ASM
