@@ -1,5 +1,5 @@
 # コマンドラインのパラメータをそのまま表示する
-LSX-Dodgers MSX-DOS CP/Mで動作します。
+LSX-Dodgers、MSX-DOS、CP/Mで動作します。
 
 コマンドラインのパラメータはデフォルトのDTA(0080H)に入力した文字数
 
