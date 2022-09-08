@@ -1,4 +1,4 @@
-# 画面に「hello, world」を表示させるプログラム
+# 画面に「hello, world」を表示させる
 
 LSX-Dodgers・MSX-DOS・CP/Mで動作します。
 
