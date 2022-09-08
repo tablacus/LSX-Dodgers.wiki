@@ -1,6 +1,6 @@
-# 画面に「hello, world」を表示させる
+# 画面に「hello, world」と表示する
 
-LSX-Dodgers・MSX-DOS・CP/Mで動作します。
+LSX-Dodgers、MSX-DOS、CP/Mで動作します。
 
 LSX-Dodgers等のプログラム(COMファイル)は0100H番地に読み込まれ0100H番地がコールされます。
 
