@@ -1,4 +1,5 @@
 # ファイルを読み込んで表示する
+LSX-Dodgers、MSX-DOSで動作します。
 
 [cat](https://github.com/tablacus/LSX-Dodgers/wiki/cat)とほとんど同じですが、決まったファイルを読み込む場合はFCBを用意します。
 
