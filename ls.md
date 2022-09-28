@@ -1,7 +1,7 @@
 # ファイル一覧を表示する
 LSX-Dodgers、MSX-DOS、CP/Mで動作します。
 
-ファイルの一覧は「011H ファイル検索(SFIRST)」と「12H 次のファイル検索(_SNEXT)」を使います。
+ファイルの一覧は「011H ファイル検索(_SFIRST)」と「12H 次のファイル検索(_SNEXT)」を使います。
 
 これらのシステムコールでマッチした場合はDTAにFCBではなくドライブ番号(1バイト)とディレクトリエントリ(32バイト)の計33バイトがコピーされる。  
 最初がドライブ番号でファイル名(8バイト)と拡張子(3バイト)が続くので、そのままオープンされていないFCBとして使用可能です。
@@ -26,7 +26,7 @@ START:				;間違えてMS-DOS環境で実行しても即終了できる
 	LD	(FCB_FILTER),A
 
 	LD	DE,FCB_FILTER
-	LD	C,011H		;ファイル検索(SFIRST) CP/M MSX-DOS
+	LD	C,011H		;ファイル検索(_SFIRST) CP/M MSX-DOS
 	CALL	SYSTEM
 LOOP1:
 	OR	A
