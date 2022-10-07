@@ -1,5 +1,7 @@
 # LSX-Dodgers/MSX-DOSサンプル
 
+基本的なシステムコールの使い方のサンプルです。
+
 - [画面に「hello, world」と表示する](https://github.com/tablacus/LSX-Dodgers/wiki/hello)
 - [コマンドラインのパラメータをそのまま表示する](https://github.com/tablacus/LSX-Dodgers/wiki/echo)
 - [コマンドラインで入力したファイルの内容を表示する](https://github.com/tablacus/LSX-Dodgers/wiki/cat)
