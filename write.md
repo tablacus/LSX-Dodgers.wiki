@@ -25,6 +25,9 @@ START:				;間違えてMS-DOS環境で実行しても即終了できる
 
 	LD	HL,1
 	LD	(FCB+14),HL	;レコードサイズを1にする
+	LD	HL,0            ;書き込み開始位置を先頭にする
+	LD	(FCB1+33), HL
+	LD	(FCB1+35), HL
 
 	LD	DE,MESSAGE	;書き込むデータの入っているアドレス
 	LD	C,01AH		;DTAの設定(_SETDTA) CP/M MSX-DOS
