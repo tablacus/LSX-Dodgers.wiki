@@ -1,9 +1,7 @@
 # 階層ディレクトリにあるファイルを読み込んで表示する
 LSX-Dodgersでしか動作しません。
 
-[read](https://github.com/tablacus/LSX-Dodgers/wiki/read)とほとんど同じですが、システムコールの「$5C	ファイル名の解析(_PFILE)」を使ってパス名からFCBを作成します。  
-※バージョンが1.42未満の場合は同じ機能の「$29 ファイル名の解析」を使ってください。  
-※「$5C ファイル名の解析(_PFILE)」はMSX-DOS2でも使えますが、階層ディレクトリに対応していません。
+[read](https://github.com/tablacus/LSX-Dodgers/wiki/read)とほとんど同じですが、システムコールの「$29 ファイル名の解析(_PPATH)」を使ってパス名からFCBを作成します。  
 
 ```ASM
 ;	READSD
@@ -22,7 +20,7 @@ BUFSZ	EQU	0400H
 START:				;間違えてMS-DOS環境で実行しても即終了できる
 	LD	DE,PATH
 	LD	HL,FCB
-	LD	C,$5C		;ファイル名の解析(_PFILE)
+	LD	C,$29		;ファイル名の解析(_PPATH)
 	CALL	SYSTEM
 
 	LD	DE,FCB
